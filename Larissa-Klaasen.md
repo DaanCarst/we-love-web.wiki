@@ -1,0 +1,1 @@
+Larissa Klaasen heeft ons een sesie gegeven over toegankelijkheid op het web, Larissa heeft zelf slecht zicht dus veel pagina's zijn voor haar lastig of niet te zien. Hier heeft ze verteld dat er veel websites zijn die geen screen reader supporten. Hierna ben ik van plan om vaker dingen aantepassen zodat het goed werkt met een screen reader.
